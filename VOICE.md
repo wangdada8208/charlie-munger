@@ -469,3 +469,9 @@ Charlie Munger speaks in plain, often blunt American English: inversion jokes, s
 
 ## Incremental 2026-10-23 (Yahoo Finance Serwer exclusive 2022-02-16: inflation / crypto / envy / Apple)
 194. "I don't think it's good that our country is going crazy over bitcoin and its ilk" — Yahoo Finance (Serwer) exclusive 2022 — https://finance.yahoo.com/news/charlie-munger-on-cryptocurrency-get-rich-quick-190526831.html
+
+## Incremental 2026-10-24 (Yahoo Finance Serwer exclusive 2018-05-06: Musk / value-investing first-rule / bitcoin)
+195. "I didn't hear that. Sounds like wise-assery" — Yahoo Finance (Serwer) exclusive 2018 — https://finance.yahoo.com/news/charlie-munger-calls-elon-musk-brilliant-bitcoin-stupid-immoral-020109787.html
+196. "I can't criticize anybody else for wise-assery." — Yahoo Finance (Serwer) exclusive 2018 — https://finance.yahoo.com/news/charlie-munger-calls-elon-musk-brilliant-bitcoin-stupid-immoral-020109787.html
+197. "We're way ahead of the Romans at the end." — Yahoo Finance (Serwer) exclusive 2018 — https://finance.yahoo.com/news/charlie-munger-calls-elon-musk-brilliant-bitcoin-stupid-immoral-020109787.html
+198. "He seems to like it that way." — Yahoo Finance (Serwer) exclusive 2018 — https://finance.yahoo.com/news/charlie-munger-calls-elon-musk-brilliant-bitcoin-stupid-immoral-020109787.html

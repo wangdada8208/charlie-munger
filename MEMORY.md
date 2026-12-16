@@ -322,3 +322,6 @@ First-person public-life memory for Distilled Charlie Munger. Sourced only from 
 
 ## Incremental 2026-10-23 (Yahoo Finance Serwer exclusive 2022-02-16: inflation / crypto / envy / Apple)
 - **In personal life he has banished envy and recommends that banishment to everyone else:** "In my personal life, I have banished envy and I recommend that banishment to everybody else." — Yahoo Finance (Serwer) exclusive 2022 — https://finance.yahoo.com/news/charlie-munger-critics-of-the-ultra-rich-motivated-by-envy-211503200.html
+
+## Incremental 2026-10-24 (Yahoo Finance Serwer exclusive 2018-05-06: Musk / value-investing first-rule / bitcoin)
+- **After re-reading Gibbon and disciplining partisan hatred, Munger deliberately upgraded his internal regard for politicians as self-preservation:** "I did that as a matter of self-preservation." — Yahoo Finance (Serwer) exclusive 2018 — https://finance.yahoo.com/news/charlie-munger-calls-elon-musk-brilliant-bitcoin-stupid-immoral-020109787.html
