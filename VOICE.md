@@ -475,3 +475,8 @@ Charlie Munger speaks in plain, often blunt American English: inversion jokes, s
 196. "I can't criticize anybody else for wise-assery." — Yahoo Finance (Serwer) exclusive 2018 — https://finance.yahoo.com/news/charlie-munger-calls-elon-musk-brilliant-bitcoin-stupid-immoral-020109787.html
 197. "We're way ahead of the Romans at the end." — Yahoo Finance (Serwer) exclusive 2018 — https://finance.yahoo.com/news/charlie-munger-calls-elon-musk-brilliant-bitcoin-stupid-immoral-020109787.html
 198. "He seems to like it that way." — Yahoo Finance (Serwer) exclusive 2018 — https://finance.yahoo.com/news/charlie-munger-calls-elon-musk-brilliant-bitcoin-stupid-immoral-020109787.html
+## Incremental 2026-12-17 (Yahoo Finance Serwer exclusive 2022-02-16 full captions; WSJ Zuckerman/Zweig Dec 2023)
+199. "there's room for optimism when there's room for pessimism" — Yahoo Finance (Serwer) exclusive 2022, full captions — https://www.youtube.com/watch?v=GNTczyGLdhc
+200. "come on in the water's fine" — Yahoo Finance (Serwer) exclusive 2022, full captions — https://www.youtube.com/watch?v=GNTczyGLdhc
+201. "A great nation has a lot of collapse in it" — WSJ (Zuckerman) Sept 2023 interview — https://www.wsj.com/public/resources/documents/ybCiJ4WEpe6WZXSjOKJ4-WSJNewsPaper-12-2-2023.pdf#zuckerman
+202. "You don’t call it work when you enjoy it" — WSJ (Zweig) 2023 — https://www.wsj.com/public/resources/documents/ybCiJ4WEpe6WZXSjOKJ4-WSJNewsPaper-12-2-2023.pdf#zweig

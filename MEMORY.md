@@ -325,3 +325,5 @@ First-person public-life memory for Distilled Charlie Munger. Sourced only from 
 
 ## Incremental 2026-10-24 (Yahoo Finance Serwer exclusive 2018-05-06: Musk / value-investing first-rule / bitcoin)
 - **After re-reading Gibbon and disciplining partisan hatred, Munger deliberately upgraded his internal regard for politicians as self-preservation:** "I did that as a matter of self-preservation." — Yahoo Finance (Serwer) exclusive 2018 — https://finance.yahoo.com/news/charlie-munger-calls-elon-musk-brilliant-bitcoin-stupid-immoral-020109787.html
+## Incremental 2026-12-17 (Yahoo Finance Serwer exclusive 2022-02-16 full captions; WSJ Zuckerman/Zweig Dec 2023)
+- **Asked for a ten-word epitaph, Munger replied "I tried to be useful."—modest, effort-focused self-assessment.:** "I tried to be useful." — WSJ (Zweig) 2023 — https://www.wsj.com/public/resources/documents/ybCiJ4WEpe6WZXSjOKJ4-WSJNewsPaper-12-2-2023.pdf#zweig
